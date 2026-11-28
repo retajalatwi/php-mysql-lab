@@ -236,7 +236,6 @@ $result = mysqli_query($con, $selectSql);
 <div class="wrap">
     <div class="top-bar">
         <h1>Coffee Log</h1>
-        <p>MIS352 &mdash; CaffeineLog (Add, Update, Delete, Search &amp; Order)</p>
     </div>
 
     <?php if ($message !== ""): ?>
